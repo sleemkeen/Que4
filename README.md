@@ -48,12 +48,3 @@ Clayton Hotel Burlington Road      Ballsbridge, Dublin       Standard King Room 
 The Chancery Hotel                  Dublin City Centre        Standard King Room • 1 queen   €229        
 Beckett Locke                       Dublin City Centre        One-Bedroom Apartment • 1...   €200        
 ```
-
-## 🛠️ How It Works
-
-1. **HTTP Requests**: Uses the `requests` library with browser-like headers to fetch webpage content
-2. **HTML Parsing**: BeautifulSoup parses the HTML and finds hotel card elements
-3. **Data Extraction**: Extracts specific information from each hotel card using CSS class selectors
-4. **Price Parsing**: Uses regex to extract numeric price values from various formats
-5. **Data Storage**: Writes all extracted data to a CSV file with proper formatting
-6. **Display**: Reads and displays the CSV data in a formatted table
