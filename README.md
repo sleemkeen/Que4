@@ -1,7 +1,6 @@
 # Hotel Price Scraper
 
-T
-A Python web scraping tool that extracts hotel pricing data from multiple hotel booking websites and saves the information to a CSV file.
+A Python web scraping tool that extracts hotel pricing data from multiple hotel booking websites and saves the information to a CSV file for CA1 Question4.
 
 ## 📋 Description
 
